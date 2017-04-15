@@ -9,6 +9,9 @@
 # Software server side
 
 # Data visualisation
+# Credits
+- WWF-Hong Kong
+- MakerBay
 
 # Team
 - Patrick Yeung [WWF]
