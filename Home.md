@@ -14,7 +14,7 @@
 - [MakerBay](https://www.makerbay.org)
 
 # Team
-- Patrick Yeung [WWF]
+- Patrick Yeung [WWF] pyeung@wwf.org.hk
 - Cesar Jung-Harada [MakerBay] +852 9610 7593, contact@cesarharada.com
 - Eddie Yung [MakerBay] eddieyung2006@gmail.com
 - Rohak Singhal [MakerBay] rohaksinghal14@gmail.com
