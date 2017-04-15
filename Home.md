@@ -2,7 +2,7 @@
 
 # Timeline
 
-# Hardware
+# Electronics
 
 # Software on board
 
@@ -15,10 +15,11 @@
 
 # Team
 - Patrick Yeung [WWF]
-- Cesar Jung-Harada [MakerBay]
-- Eddie Yung [MakerBay]
-- Rohak Singhal [MakerBay]
-- Jackie Wong [MakerBay]
+- Cesar Jung-Harada [MakerBay] +852 9610 7593, contact@cesarharada.com
+- Eddie Yung [MakerBay] eddieyung2006@gmail.com
+- Rohak Singhal [MakerBay] rohaksinghal14@gmail.com
+- Jackie Wong [MakerBay] chinsun91@gmail.com
+- Michael CY CHENG [INDEPENDENT] +852 9809 8736, mic.cycheng@gmail.com
 
 # Participants
 11 schools
