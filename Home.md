@@ -1,6 +1,8 @@
 # Goal
 
 # Timeline
+# Coconut
+![supermarket coconut](https://c1.staticflickr.com/1/743/32590198664_fbb815bce5_z.jpg)
 
 # Electronics
 
