@@ -10,8 +10,8 @@
 
 # Data visualisation
 # Credits
-- WWF-Hong Kong
-- MakerBay
+- [WWF-Hong Kong](https://wwf.org.hk)
+- [MakerBay](https://www.makerbay.org)
 
 # Team
 - Patrick Yeung [WWF]
